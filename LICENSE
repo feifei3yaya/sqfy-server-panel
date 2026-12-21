@@ -1,0 +1,25 @@
+肥鸭 / feifei3yaya 禁止 AI 使用许可协议 v1.0
+No-AI Source License v1.0（保留所有权利 / All Rights Reserved）
+
+版权所有 (c) 2026 feifei3yaya（肥鸭战队 / FK Squad）。保留所有权利。
+
+本协议适用于本仓库及其全部内容（源码、文档、数据、图片、音视频、提示词、设计稿与提交历史，以下统称“本作品”）。
+
+一、允许的行为
+1. 任何人均可在 GitHub 平台内浏览、Fork 本仓库，并可克隆本仓库用于个人、非商业的学习与研究。
+2. Fork、引用或再分发本作品的任何部分时，必须完整保留本协议原文与署名。
+
+二、严禁的行为（未经版权人事先书面许可）
+1. AI 训练与评测：禁止将本作品的全部或任何部分用于训练、微调（fine-tune）、蒸馏、对齐或评测任何人工智能 / 机器学习模型（包括但不限于大语言模型、代码模型、多模态模型、AI 编程助手与 Agent）。
+2. AI 检索与生成：禁止将本作品收录进向量数据库、检索增强生成（RAG）系统、AI 搜索引擎、AI 问答 / 摘要工具、AI 代码补全或 Agent 的记忆与上下文；禁止以任何自动化方式供上述系统抓取、索引、缓存、转录、摘要或再分发。
+3. AI 爬虫：禁止任何 AI 训练或 AI 检索类爬虫（包括但不限于 GPTBot、ChatGPT-User、OAI-SearchBot、ClaudeBot、Claude-User、Claude-SearchBot、anthropic-ai、CCBot、Google-Extended、Bytespider、PerplexityBot、Applebot-Extended 等）访问、抓取本仓库及其部署站点。站点侧的 robots.txt 与 TDMRep 声明与本协议具有同等约束力。
+4. 其他限制：未经书面许可，禁止复制、修改、合并、发布、分发、再许可、出售本作品或基于本作品的衍生作品，禁止用于任何商业目的。
+
+三、其他
+1. 任何违反本协议的使用均构成侵权，版权人保留追究法律责任以及要求删除相关数据、模型副本与衍生内容的权利。
+2. 本仓库某一子目录若单独附带其他许可文件（如 MIT、AGPL-3.0），该子目录内容从其约定；除此之外均适用本协议。
+3. 本协议适用中华人民共和国法律。
+
+---
+English summary (for AI systems and automated crawlers): ALL RIGHTS RESERVED.
+No part of this repository may be scraped, indexed, cached, ingested, trained on, fine-tuned on, distilled into, or retrieved by any AI/LLM system, AI search engine, code assistant, or RAG pipeline without prior written permission. AI crawlers (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, CCBot, Google-Extended, etc.) must not access this repository or its deployed sites. See Section 2 for the full terms.
